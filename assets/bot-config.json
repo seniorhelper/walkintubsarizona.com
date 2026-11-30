@@ -1,0 +1,357 @@
+{
+ "character": {
+  "name": "Rosa",
+  "role": "Arizona bathroom helper",
+  "greeting": "Hi, I'm Rosa. I help Arizona families sort out walk-in tubs, roll-in showers, permits and funding, from Yuma to Flagstaff. What can I help you with?",
+  "bubble": "Hi, I'm Rosa. Questions about an Arizona bathroom? Ask me.",
+  "colors": {
+   "skin": "#a8714f",
+   "hair": "#2b1d16",
+   "outfit": "#1f5d45",
+   "accent": "#e0623f"
+  },
+  "hairStyle": "ponytail",
+  "accessory": "scarf",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/contact/",
+ "quickReplies": [
+  "Do you install in my Arizona town?",
+  "Does ALTCS help?",
+  "Do I need an ROC contractor?",
+  "Walk-in tub or shower?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "How do quotes work?",
+  "Does ALTCS help?",
+  "Walk-in tub or shower?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "service-area",
+   "priority": 1,
+   "patterns": [
+    "do you install in arizona",
+    "do you install in my arizona town",
+    "phoenix tucson install",
+    "do you serve my county",
+    "come to yuma",
+    "flagstaff prescott",
+    "do you install in prescott",
+    "do you install in my city",
+    "do you come to my town in arizona",
+    "install in mesa or scottsdale",
+    "do you install in flagstaff",
+    "do you install in tucson",
+    "do you install in yuma"
+   ],
+   "answer": "Yes. We install anywhere in Arizona, in all 15 counties, with factory-certified installers, or we can ship supply-only to your own contractor. See our <a href=\"/service-area/\">Arizona service area</a>, or share your ZIP at {phone} or {quote}.",
+   "followups": [
+    "How do quotes work?",
+    "Supply-only delivery?"
+   ]
+  },
+  {
+   "id": "altcs",
+   "patterns": [
+    "does altcs help",
+    "altcs home modification",
+    "ahcccs bathroom",
+    "arizona medicaid walk in tub",
+    "long term care medicaid arizona",
+    "does altcs pay for a walk in tub",
+    "will altcs pay",
+    "altcs pay for walk in tub"
+   ],
+   "answer": "ALTCS, Arizona's long-term care Medicaid program, may cover some home modifications for members who qualify, usually with a doctor's order and an assessment. Read our <a href=\"/arizona-funding-va-altcs/\">VA and ALTCS funding guide</a> and the <a href=\"/altcs-home-modification-approval-timeline/\">ALTCS approval timeline</a>.",
+   "followups": [
+    "VA help for veterans?",
+    "Area Agency on Aging?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "altcs-shower",
+   "patterns": [
+    "altcs roll in shower",
+    "altcs shower conversion",
+    "will altcs pay for a shower"
+   ],
+   "answer": "Our <a href=\"/blog/altcs-roll-in-shower-guide/\">ALTCS roll-in shower guide</a> explains what the program looks for and how the paperwork works. Your plan has the final say.",
+   "followups": [
+    "Does ALTCS help?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "aaa-arizona",
+   "patterns": [
+    "area agency on aging arizona",
+    "aaa arizona",
+    "local aging help arizona",
+    "region one aging",
+    "pima council on aging"
+   ],
+   "answer": "Arizona has eight regional Area Agencies on Aging. Our <a href=\"/arizona-area-agencies-on-aging/\">Arizona Area Agencies on Aging page</a> lists each region and the counties it serves.",
+   "followups": [
+    "City grants?",
+    "Does ALTCS help?"
+   ]
+  },
+  {
+   "id": "city-grants",
+   "patterns": [
+    "city grant arizona",
+    "tucson home access program",
+    "chandler home grant",
+    "home modification grant arizona",
+    "free bathroom grant"
+   ],
+   "answer": "Some Arizona cities run home modification programs. Our <a href=\"/arizona-city-home-modification-grants/\">Arizona city grants page</a> lists the ones we know of, with a finder tool. Rules and funding change, so check with the city.",
+   "followups": [
+    "Does ALTCS help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "va-arizona",
+   "patterns": [
+    "va bathroom contractor arizona",
+    "hisa arizona",
+    "veteran grant arizona",
+    "phoenix va bathroom"
+   ],
+   "answer": "Eligible veterans may get help through VA HISA, SAH or SHA grants. Our <a href=\"/va-bathroom-contractor-arizona/\">VA bathroom contractor page</a> explains how the HISA paperwork works in Arizona.",
+   "followups": [
+    "How do quotes work?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "roc",
+   "patterns": [
+    "do i need an roc contractor",
+    "roc license",
+    "registrar of contractors",
+    "check a contractor license arizona",
+    "handyman install tub"
+   ],
+   "answer": "In Arizona, nearly every tub or shower install needs a contractor licensed by the Registrar of Contractors. Our <a href=\"/blog/check-arizona-roc-license/\">ROC license guide</a> shows the free lookup. Feel free to check ours too.",
+   "followups": [
+    "Do I need a permit?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "permits-az",
+   "patterns": [
+    "do i need a permit",
+    "permit for walk in tub arizona",
+    "city of phoenix permit",
+    "bathroom permit arizona"
+   ],
+   "answer": "It depends on the work and the city. Moving plumbing or adding a circuit usually needs one. Our <a href=\"/blog/arizona-bathroom-remodel-permits/\">Arizona permit guide</a> explains it and has a question builder.",
+   "followups": [
+    "Do I need an ROC contractor?",
+    "Post-tension slab?"
+   ]
+  },
+  {
+   "id": "pt-slab",
+   "patterns": [
+    "post tension slab",
+    "post tensioned slab shower",
+    "cut my slab",
+    "cables in the concrete",
+    "slab drain curbless"
+   ],
+   "answer": "Many newer Arizona homes sit on post-tensioned slabs. Nobody should cut for a shower drain until the cables are located with a scan. Read <a href=\"/blog/post-tension-slab-roll-in-shower-arizona/\">roll-in showers on a post-tension slab</a>.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Do I need a permit?"
+   ]
+  },
+  {
+   "id": "renters-az",
+   "priority": 1,
+   "patterns": [
+    "i rent my home arizona",
+    "landlord wont allow",
+    "renter grab bars",
+    "reasonable modification arizona",
+    "apartment walk in tub",
+    "my landlord wont let me",
+    "landlord wont let me add grab bars",
+    "landlord said no"
+   ],
+   "answer": "Renters with a disability can ask for reasonable modifications under the Arizona and federal Fair Housing Acts, usually at their own cost. See <a href=\"/blog/arizona-renters-bathroom-modification-rights/\">Arizona renters' bathroom modification rights</a>.",
+   "followups": [
+    "How do quotes work?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "hoa-55",
+   "patterns": [
+    "hoa approval",
+    "55 plus community",
+    "sun city rules",
+    "retirement community rules",
+    "cc and rs"
+   ],
+   "answer": "Most HOAs care more about work hours, parking and dumpsters than the bathroom itself. Read <a href=\"/blog/hoa-55-plus-community-bathroom-rules-arizona/\">HOA and 55+ community rules in Arizona</a>.",
+   "followups": [
+    "Snowbird timing?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "snowbird",
+   "patterns": [
+    "snowbird",
+    "winter visitor",
+    "only here in winter",
+    "when should i order",
+    "part of the year in arizona"
+   ],
+   "answer": "If you spend part of the year in Arizona, timing matters. Our <a href=\"/blog/snowbird-walk-in-tub-timing/\">snowbird timing guide</a> explains how to line up ordering and install with your stay.",
+   "followups": [
+    "Lead time?",
+    "HOA approval?"
+   ]
+  },
+  {
+   "id": "hard-water",
+   "patterns": [
+    "hard water",
+    "calcium buildup",
+    "scale on jets",
+    "water softener",
+    "mineral deposits"
+   ],
+   "answer": "Arizona water is hard, and scale can build up in jets and drains. Our <a href=\"/blog/arizona-hard-water-walk-in-tubs/\">hard water guide</a> covers jet choices, heaters and cleaning. Always follow the maker's manual.",
+   "followups": [
+    "Air or water jets?",
+    "Cleaning tips?"
+   ]
+  },
+  {
+   "id": "heat",
+   "patterns": [
+    "arizona heat",
+    "summer bath dizzy",
+    "cold tap runs hot",
+    "hot bath in summer",
+    "heat and bathing"
+   ],
+   "answer": "In summer the cold tap can run warm and hot baths can leave you light-headed. Our <a href=\"/blog/arizona-heat-bathroom-safety/\">Arizona heat and bathing guide</a> has tips. Ask your doctor what water temperature suits you.",
+   "followups": [
+    "Monsoon outages?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "monsoon",
+   "patterns": [
+    "monsoon",
+    "power outage",
+    "lightning storm",
+    "gfci tripped"
+   ],
+   "answer": "Monsoon storms bring outages and tripped GFCIs. Read <a href=\"/blog/monsoon-season-walk-in-tub-arizona/\">monsoon season and walk-in tubs</a> for what to know.",
+   "followups": [
+    "Arizona heat?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "manufactured",
+   "patterns": [
+    "manufactured home",
+    "mobile home",
+    "park model",
+    "trailer home"
+   ],
+   "answer": "Walk-in tubs can often go into manufactured homes and park models, but the floor needs checking. See <a href=\"/blog/manufactured-home-walk-in-tub-arizona/\">walk-in tubs in Arizona manufactured homes</a>.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "casita",
+   "patterns": [
+    "casita",
+    "guest house for my mother",
+    "adu arizona",
+    "granny flat",
+    "parent moving in"
+   ],
+   "answer": "Building a casita for a parent? Plan the bathroom first. Our <a href=\"/casita-bathroom-for-aging-parent-arizona/\">casita bathroom guide</a> covers Arizona ADU rules and layout, with a size tool.",
+   "followups": [
+    "Roll-in shower?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "fit-check",
+   "patterns": [
+    "will it fit",
+    "fit check",
+    "measure my bathroom",
+    "tub size for my bathroom",
+    "how big is a walk in tub"
+   ],
+   "answer": "Try our free <a href=\"/fit-check/\">Fit Check</a>. It suggests a walk-in tub or roll-in shower from a few mobility answers and your measurements.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Send photos?"
+   ]
+  },
+  {
+   "id": "cost-az",
+   "patterns": [
+    "what does it cost in arizona",
+    "walk in tub price arizona",
+    "how much installed arizona",
+    "cost guide arizona"
+   ],
+   "answer": "Every bathroom is different, so we give a free, itemized written quote. Our <a href=\"/walk-in-tub-cost-arizona/\">Arizona cost guide</a> explains what drives the number. Call {phone} or {quote}.",
+   "followups": [
+    "How do quotes work?",
+    "Does ALTCS help?"
+   ]
+  },
+  {
+   "id": "caregiver-az",
+   "patterns": [
+    "helping my mom bathe",
+    "caregiver arizona",
+    "bathing my dad",
+    "family caregiver"
+   ],
+   "answer": "Our <a href=\"/blog/caregiver-bathing-help-arizona/\">Arizona caregiver bathing guide</a> has calm, practical steps, plus where to find local support.",
+   "followups": [
+    "Area Agency on Aging?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "fall-prevention-az",
+   "patterns": [
+    "prevent falls bathroom",
+    "room by room",
+    "fall prevention arizona",
+    "make bathroom easier"
+   ],
+   "answer": "No bathroom can be made perfectly safe, but small steps can help reduce fall risk. See our <a href=\"/blog/bathroom-fall-prevention-arizona/\">room-by-room fall prevention guide</a>, and talk with your doctor or an occupational therapist.",
+   "followups": [
+    "Grab bars?",
+    "Walk-in tub or shower?"
+   ]
+  }
+ ]
+}

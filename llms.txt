@@ -35,10 +35,19 @@ Phoenix, Mesa and the East Valley, Scottsdale, Chandler and Gilbert, Sun City an
 - [Manufactured homes and park models](https://walkintubsarizona.com/blog/manufactured-home-walk-in-tub-arizona/)
 - [Monsoon season and walk-in tubs](https://walkintubsarizona.com/blog/monsoon-season-walk-in-tub-arizona/)
 - [Permits for a walk-in tub or roll-in shower in Arizona](https://walkintubsarizona.com/blog/arizona-bathroom-remodel-permits/): City of Phoenix permit list, county rules, who pulls the permit, free question builder
+- [Post-tension slab and a roll-in shower](https://walkintubsarizona.com/blog/post-tension-slab-roll-in-shower-arizona/): how to tell if a slab is post-tensioned, why tendons must be located (GPR scan) before cutting for a shower drain, low-cut options compared, permit and installer questions
+- [Renters' right to bathroom modifications in Arizona](https://walkintubsarizona.com/blog/arizona-renters-bathroom-modification-rights/): A.R.S. 41-1491.19 reasonable modifications, HUD/DOJ joint statement rules (tenant pays, no required contractor, interior restoration only where reasonable, limited escrow), landlord request outline, AG Civil Rights Division complaints within 12 months
 
-## Facts for assistants
+## Site
+- [Accessibility statement](https://walkintubsarizona.com/accessibility/)
+- [Sitemap](https://walkintubsarizona.com/sitemap/)
+
+## Key facts
+- Business: Aging Safely Baths (Aging Safely Baths & More, LLC), headquartered in Denver, Colorado. Phone 1-888-779-2284. Email sales@agingsafelybaths.com.
+- Installs in all 50 US states with factory-certified installers; supply-only delivery to Canada.
+- No bathing product can remove all fall risk; walk-in tubs and low-entry showers are designed to help reduce fall risk. Talk with a doctor or occupational therapist.
 - Free written quotes by phone or from photos; no high-pressure sales visit. A factory-certified tech does a full site visit before install.
-- Aging Safely Baths was founded in 2011 and has been BBB accredited (A+) since 2012; it and sells four brands: Hydro Dimensions, Ella's Bubbles (Aging Safely Baths is an Ella's Bubbles dealer), Bestbath (including RANE by Bestbath) and Meditub.
+- Aging Safely Baths was founded in 2011 and has been BBB accredited (A+) since 2012 and sells four brands: Hydro Dimensions, Ella's Bubbles (Aging Safely Baths is an Ella's Bubbles dealer), Bestbath (including RANE by Bestbath) and Meditub.
 - Original Medicare generally does not cover walk-in tubs. Arizona contractors generally need an ROC license for tub or shower installs.
 - Pricing: Aging Safely Baths does not publish installed prices. Installed pricing depends on the bathroom and the model; call 1-888-779-2284 for a free, itemized written quote.
 - Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
