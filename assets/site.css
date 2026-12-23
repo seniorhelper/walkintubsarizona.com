@@ -326,3 +326,10 @@ h3{font-weight:700}
 .liability-note{max-width:1100px;margin:14px auto 0;padding:0 16px;font-size:13px;line-height:1.55;opacity:.85}
 #adu-sqft{width:12em!important}
 .mt28{margin-top:28px}
+
+/* header: seal sits in the bar on laptops, small row on phones */
+@media (min-width:861px) and (max-width:1440px){.hd .bbb-seal.bbb-d{display:inline-flex;margin-left:auto}.hd .bbb-d img{height:46px}.hd .bbb-m{display:none}.hd .call{margin-left:6px}}
+@media (min-width:1441px) and (max-width:1840px){.hd .wrap{max-width:1480px;gap:10px}.hd .nav a{padding:10px 7px;font-size:.94rem}.hd .bbb-seal.bbb-d{display:inline-flex}.hd .bbb-d img{height:42px}.hd .bbb-m{display:none}.hd .call{font-size:1rem;padding:12px 14px}}
+.choice .card{display:flex;flex-direction:column;align-items:flex-start}.choice .btn{margin-top:auto}
+.fig{margin:22px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;max-width:760px}.fig svg,.fig img{display:block;width:100%;height:auto}.fig figcaption{font-size:.98rem;color:var(--muted);padding-top:10px}
+.prose .tbl{margin:18px 0}
